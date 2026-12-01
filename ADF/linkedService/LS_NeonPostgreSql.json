@@ -1,0 +1,24 @@
+{
+	"name": "LS_NeonPostgreSql",
+	"properties": {
+		"annotations": [],
+		"type": "PostgreSqlV2",
+		"typeProperties": {
+			"server": "ep-holy-river-bebedhrz-pooler.c-9.us-east-2.aws.neon.tech",
+			"port": 5432,
+			"database": "neondb",
+			"username": "neondb_owner",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "NeonPostgres-Password"
+			},
+			"sslMode": 2,
+			"authenticationType": "Basic"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/linkedservices"
+}

@@ -1,0 +1,10 @@
+{
+	"name": "LS_ProjectDE1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://projectde1.dfs.core.windows.net/"
+		}
+	}
+}
